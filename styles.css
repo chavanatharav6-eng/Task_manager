@@ -1,0 +1,13 @@
+:root { font-family: system-ui, sans-serif; color-scheme: light dark; }
+body { margin: 0; }
+main { max-width: 36rem; margin: 2rem auto; padding: 0 1rem; }
+form { display: grid; gap: .5rem; }
+input, textarea, button { font: inherit; padding: .5rem .75rem; }
+button { cursor: pointer; margin-right: .5rem; }
+ul { list-style: none; padding: 0; }
+li { display: flex; gap: .75rem; align-items: center; padding: .75rem 0; border-bottom: 1px solid #8886; }
+li section { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+h2 { font-size: 1rem; margin: 0; }
+li p { margin: .25rem 0 0; opacity: .75; }
+.done h2 { text-decoration: line-through; }
+[role="alert"] { color: #d33; }
